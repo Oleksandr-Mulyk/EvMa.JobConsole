@@ -1,0 +1,16 @@
+[submodule "EvMa.JobConsole.Execution"]
+	path = libraries/EvMa.JobConsole.Execution
+	url = ./libraries/EvMa.JobConsole.Execution
+	branch = main
+[submodule "EvMa.JobConsole.History"]
+	path = libraries/EvMa.JobConsole.History
+	url = ./libraries/EvMa.JobConsole.History
+	branch = main
+[submodule "EvMa.JobConsole.Management"]
+	path = libraries/EvMa.JobConsole.Management
+	url = ./libraries/EvMa.JobConsole.Management
+	branch = main
+[submodule "EvMa.JobConsole.Monitoring"]
+	path = libraries/EvMa.JobConsole.Monitoring
+	url = ./libraries/EvMa.JobConsole.Monitoring
+	branch = main

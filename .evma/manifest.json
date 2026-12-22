@@ -1,0 +1,43 @@
+{
+    "schemaVersion":  1,
+    "kind":  "workspace",
+    "name":  "EvMa.JobConsole",
+    "managedFiles":  [
+                         {
+                             "path":  ".ci/PendingTests.ps1",
+                             "sha256":  "4ac0e3f6b9be2554b37c383be0e5c63e0cb9a9e7f555f6061ef5c2a4ff5c7368"
+                         },
+                         {
+                             "path":  ".ci/ScopePolicy.ps1",
+                             "sha256":  "b2945ad5b031bd2dbad434b05bccfd30c0fbfc1be62150eb312774068612c380"
+                         },
+                         {
+                             "path":  ".ci/Test-PrScope.ps1",
+                             "sha256":  "58388a77863f9fa6e0adc8643a1aedcf6a7b2d2ed7c7bc4cf90789db7c47277f"
+                         },
+                         {
+                             "path":  ".editorconfig",
+                             "sha256":  "81ed741561d5abb32a7aa7481427d6a1223fcf527cfba156d49bc71c1e22c415"
+                         },
+                         {
+                             "path":  ".gitattributes",
+                             "sha256":  "9a5b3e8c93ebcd35a580f2c2cf3b51cad2f4e5c1514a6984f454f36b355dacd8"
+                         },
+                         {
+                             "path":  ".github/workflows/scope.yml",
+                             "sha256":  "dc0dd0a2dfb90c0894f73ded090ecd0c140f2c69f83d4ecdea9447ad15af3680"
+                         },
+                         {
+                             "path":  ".gitignore",
+                             "sha256":  "b7b26e180e7e9980380ec8602754da5fba6a62cb9ef7b8ec9cd563d31fc690ba"
+                         },
+                         {
+                             "path":  "AGENTS.md",
+                             "sha256":  "1d476a2bd84368e9cc7f51edeed1704420cfdfe718ee4a0ef47b35a09cb937c0"
+                         },
+                         {
+                             "path":  "global.json",
+                             "sha256":  "69d9658aa917dc1cdd909d0f192fdc3eb410c501c8ed1d28052db05e7ccd06e4"
+                         }
+                     ]
+}

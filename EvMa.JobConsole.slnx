@@ -1,0 +1,47 @@
+<Solution>
+  <Folder Name="/libraries/" />
+  <Folder Name="/libraries/EvMa.JobConsole.Execution/" />
+  <Folder Name="/libraries/EvMa.JobConsole.Execution/samples/">
+    <Project Path="libraries/EvMa.JobConsole.Execution/samples/EvMa.JobConsole.Execution.Samples/EvMa.JobConsole.Execution.Samples.csproj" />
+  </Folder>
+  <Folder Name="/libraries/EvMa.JobConsole.Execution/src/">
+    <Project Path="libraries/EvMa.JobConsole.Execution/src/EvMa.JobConsole.Execution/EvMa.JobConsole.Execution.csproj" />
+  </Folder>
+  <Folder Name="/libraries/EvMa.JobConsole.Execution/tests/">
+    <Project Path="libraries/EvMa.JobConsole.Execution/tests/EvMa.JobConsole.Execution.IntegrationTests/EvMa.JobConsole.Execution.IntegrationTests.csproj" />
+    <Project Path="libraries/EvMa.JobConsole.Execution/tests/EvMa.JobConsole.Execution.UnitTests/EvMa.JobConsole.Execution.UnitTests.csproj" />
+  </Folder>
+  <Folder Name="/libraries/EvMa.JobConsole.History/" />
+  <Folder Name="/libraries/EvMa.JobConsole.History/samples/">
+    <Project Path="libraries/EvMa.JobConsole.History/samples/EvMa.JobConsole.History.Samples/EvMa.JobConsole.History.Samples.csproj" />
+  </Folder>
+  <Folder Name="/libraries/EvMa.JobConsole.History/src/">
+    <Project Path="libraries/EvMa.JobConsole.History/src/EvMa.JobConsole.History/EvMa.JobConsole.History.csproj" />
+  </Folder>
+  <Folder Name="/libraries/EvMa.JobConsole.History/tests/">
+    <Project Path="libraries/EvMa.JobConsole.History/tests/EvMa.JobConsole.History.IntegrationTests/EvMa.JobConsole.History.IntegrationTests.csproj" />
+    <Project Path="libraries/EvMa.JobConsole.History/tests/EvMa.JobConsole.History.UnitTests/EvMa.JobConsole.History.UnitTests.csproj" />
+  </Folder>
+  <Folder Name="/libraries/EvMa.JobConsole.Management/" />
+  <Folder Name="/libraries/EvMa.JobConsole.Management/samples/">
+    <Project Path="libraries/EvMa.JobConsole.Management/samples/EvMa.JobConsole.Management.Samples/EvMa.JobConsole.Management.Samples.csproj" />
+  </Folder>
+  <Folder Name="/libraries/EvMa.JobConsole.Management/src/">
+    <Project Path="libraries/EvMa.JobConsole.Management/src/EvMa.JobConsole.Management/EvMa.JobConsole.Management.csproj" />
+  </Folder>
+  <Folder Name="/libraries/EvMa.JobConsole.Management/tests/">
+    <Project Path="libraries/EvMa.JobConsole.Management/tests/EvMa.JobConsole.Management.IntegrationTests/EvMa.JobConsole.Management.IntegrationTests.csproj" />
+    <Project Path="libraries/EvMa.JobConsole.Management/tests/EvMa.JobConsole.Management.UnitTests/EvMa.JobConsole.Management.UnitTests.csproj" />
+  </Folder>
+  <Folder Name="/libraries/EvMa.JobConsole.Monitoring/" />
+  <Folder Name="/libraries/EvMa.JobConsole.Monitoring/samples/">
+    <Project Path="libraries/EvMa.JobConsole.Monitoring/samples/EvMa.JobConsole.Monitoring.Samples/EvMa.JobConsole.Monitoring.Samples.csproj" />
+  </Folder>
+  <Folder Name="/libraries/EvMa.JobConsole.Monitoring/src/">
+    <Project Path="libraries/EvMa.JobConsole.Monitoring/src/EvMa.JobConsole.Monitoring/EvMa.JobConsole.Monitoring.csproj" />
+  </Folder>
+  <Folder Name="/libraries/EvMa.JobConsole.Monitoring/tests/">
+    <Project Path="libraries/EvMa.JobConsole.Monitoring/tests/EvMa.JobConsole.Monitoring.IntegrationTests/EvMa.JobConsole.Monitoring.IntegrationTests.csproj" />
+    <Project Path="libraries/EvMa.JobConsole.Monitoring/tests/EvMa.JobConsole.Monitoring.UnitTests/EvMa.JobConsole.Monitoring.UnitTests.csproj" />
+  </Folder>
+</Solution>
