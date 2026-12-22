@@ -1,16 +1,16 @@
 [submodule "EvMa.JobConsole.Execution"]
 	path = libraries/EvMa.JobConsole.Execution
-	url = ./libraries/EvMa.JobConsole.Execution
+	url = https://github.com/Oleksandr-Mulyk/EvMa.JobConsole.Execution.git
 	branch = main
 [submodule "EvMa.JobConsole.History"]
 	path = libraries/EvMa.JobConsole.History
-	url = ./libraries/EvMa.JobConsole.History
+	url = https://github.com/Oleksandr-Mulyk/EvMa.JobConsole.History.git
 	branch = main
 [submodule "EvMa.JobConsole.Management"]
 	path = libraries/EvMa.JobConsole.Management
-	url = ./libraries/EvMa.JobConsole.Management
+	url = https://github.com/Oleksandr-Mulyk/EvMa.JobConsole.Management.git
 	branch = main
 [submodule "EvMa.JobConsole.Monitoring"]
 	path = libraries/EvMa.JobConsole.Monitoring
-	url = ./libraries/EvMa.JobConsole.Monitoring
+	url = https://github.com/Oleksandr-Mulyk/EvMa.JobConsole.Monitoring.git
 	branch = main
