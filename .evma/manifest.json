@@ -9,11 +9,11 @@
                          },
                          {
                              "path":  ".ci/ScopePolicy.ps1",
-                             "sha256":  "b2945ad5b031bd2dbad434b05bccfd30c0fbfc1be62150eb312774068612c380"
+                             "sha256":  "08ceb86ac48ee4f61a6c8b7af454f9027e381e82f0b0ca4c67394f1707d5478e"
                          },
                          {
                              "path":  ".ci/Test-PrScope.ps1",
-                             "sha256":  "58388a77863f9fa6e0adc8643a1aedcf6a7b2d2ed7c7bc4cf90789db7c47277f"
+                             "sha256":  "9ecec832baa0fe99c713061c2d25cd8f4669050ced2efa79e5d377044a8d2e72"
                          },
                          {
                              "path":  ".editorconfig",
